@@ -1,0 +1,12 @@
+SELECT * FROM products;
+SELECT name, phone FROM shippers;
+
+SELECT AVG(price) FROM products;
+SELECT MAX(price) FROM products;
+SELECT MIN(price) FROM products;
+
+SELECT DISTINCT category_id, price FROM products ORDER BY PRICE DESC LIMIT 10;
+
+SELECT COUNT(*) FROM products WHERE price BETWEEN 20 AND 100;
+
+SELECT supplier_id, count(name) as number_of_products, AVG(price) as average_price FROM products GROUP BY supplier_id;
